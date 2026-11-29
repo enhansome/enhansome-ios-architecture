@@ -824,7 +824,7 @@
                 "open_issues": 4,
                 "owner": "spotify",
                 "repo": "Mobius.swift",
-                "stars": 582,
+                "stars": 583,
                 "topics": [
                   "functional-reactive-programming",
                   "ios",
@@ -993,6 +993,42 @@
             },
             {
               "node_type": "item",
+              "title": "Highway",
+              "description": "Fast and simple multi-store Redux-like architecture for iOS/OSX applications",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Fast and simple multi-store Redux-like architecture framework for iOS/OSX applications  ",
+                "homepage": null,
+                "id": 507390269,
+                "language": "Swift",
+                "license": "MIT",
+                "last_commit": "2023-11-04T15:33:30Z",
+                "open_issues": 0,
+                "owner": "cooler333",
+                "repo": "Highway",
+                "stars": 46,
+                "topics": [
+                  "architecture",
+                  "composable",
+                  "flux",
+                  "ios",
+                  "multistore",
+                  "osx",
+                  "redux",
+                  "state-machine",
+                  "swift",
+                  "swiftui",
+                  "tea",
+                  "testability",
+                  "udf",
+                  "unidirectional-data-flow"
+                ]
+              },
+              "first_seen": "2026-08-28T06:22:06.873Z"
+            },
+            {
+              "node_type": "item",
               "title": "ReCombine",
               "description": "A Swift Redux library utilizing Apple's Combine Framework",
               "children": [],
@@ -1013,42 +1049,6 @@
                   "redux-framework",
                   "swift",
                   "swiftui"
-                ]
-              },
-              "first_seen": "2026-08-28T06:22:06.873Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Highway",
-              "description": "Fast and simple multi-store Redux-like architecture for iOS/OSX applications",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Fast and simple multi-store Redux-like architecture framework for iOS/OSX applications  ",
-                "homepage": null,
-                "id": 507390269,
-                "language": "Swift",
-                "license": "MIT",
-                "last_commit": "2023-11-04T15:33:30Z",
-                "open_issues": 0,
-                "owner": "cooler333",
-                "repo": "Highway",
-                "stars": 45,
-                "topics": [
-                  "architecture",
-                  "composable",
-                  "flux",
-                  "ios",
-                  "multistore",
-                  "osx",
-                  "redux",
-                  "state-machine",
-                  "swift",
-                  "swiftui",
-                  "tea",
-                  "testability",
-                  "udf",
-                  "unidirectional-data-flow"
                 ]
               },
               "first_seen": "2026-08-28T06:22:06.873Z"
@@ -1134,7 +1134,7 @@
                 "open_issues": 5,
                 "owner": "ferranabello",
                 "repo": "Viperit",
-                "stars": 512,
+                "stars": 511,
                 "topics": [
                   "carthage",
                   "cocoapods",
@@ -1319,7 +1319,7 @@
                 "open_issues": 24,
                 "owner": "johnpatrickmorgan",
                 "repo": "FlowStacks",
-                "stars": 972,
+                "stars": 971,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:06.873Z"
@@ -1599,7 +1599,7 @@
                 "open_issues": 13,
                 "owner": "airbnb",
                 "repo": "epoxy-ios",
-                "stars": 1319,
+                "stars": 1320,
                 "topics": [
                   "ios",
                   "swift",
@@ -1811,6 +1811,35 @@
             },
             {
               "node_type": "item",
+              "title": "FunctionalTableData",
+              "description": "Declarative UITableViewDataSource implementation",
+              "children": [],
+              "repo_info": {
+                "archived": true,
+                "description": "Declarative UITableViewDataSource implementation",
+                "homepage": null,
+                "id": 98907583,
+                "language": "Swift",
+                "license": "MIT",
+                "last_commit": "2025-08-07T14:57:28Z",
+                "open_issues": 13,
+                "owner": "Shopify",
+                "repo": "FunctionalTableData",
+                "stars": 371,
+                "topics": [
+                  "declarative",
+                  "functional-programming",
+                  "ios",
+                  "swift",
+                  "uicollectionview",
+                  "uitableview",
+                  "user-interface"
+                ]
+              },
+              "first_seen": "2026-08-28T06:22:06.873Z"
+            },
+            {
+              "node_type": "item",
               "title": "Bento",
               "description": "Swift library for building component-based interfaces on top of UITableView",
               "children": [],
@@ -1834,35 +1863,6 @@
                   "ios-swift",
                   "swift",
                   "uitableview"
-                ]
-              },
-              "first_seen": "2026-08-28T06:22:06.873Z"
-            },
-            {
-              "node_type": "item",
-              "title": "FunctionalTableData",
-              "description": "Declarative UITableViewDataSource implementation",
-              "children": [],
-              "repo_info": {
-                "archived": true,
-                "description": "Declarative UITableViewDataSource implementation",
-                "homepage": null,
-                "id": 98907583,
-                "language": "Swift",
-                "license": "MIT",
-                "last_commit": "2025-08-07T14:57:28Z",
-                "open_issues": 13,
-                "owner": "Shopify",
-                "repo": "FunctionalTableData",
-                "stars": 370,
-                "topics": [
-                  "declarative",
-                  "functional-programming",
-                  "ios",
-                  "swift",
-                  "uicollectionview",
-                  "uitableview",
-                  "user-interface"
                 ]
               },
               "first_seen": "2026-08-28T06:22:06.873Z"
@@ -2191,7 +2191,7 @@
                 "open_issues": 1023,
                 "owner": "onmyway133",
                 "repo": "blog",
-                "stars": 701,
+                "stars": 700,
                 "topics": [
                   "blog",
                   "markdown"
@@ -2607,7 +2607,7 @@
                 "language": "Swift",
                 "license": "MIT",
                 "last_commit": "2026-11-13T17:31:35Z",
-                "open_issues": 19,
+                "open_issues": 20,
                 "owner": "ReactiveX",
                 "repo": "RxSwift",
                 "stars": 24625,
@@ -2731,7 +2731,7 @@
                 "open_issues": 2,
                 "owner": "RxSwiftCommunity",
                 "repo": "RxFlow",
-                "stars": 1904,
+                "stars": 1905,
                 "topics": [
                   "coordinator",
                   "flow",
@@ -2786,7 +2786,7 @@
                 "open_issues": 1023,
                 "owner": "onmyway133",
                 "repo": "blog",
-                "stars": 701,
+                "stars": 700,
                 "topics": [
                   "blog",
                   "markdown"
@@ -2810,7 +2810,7 @@
                 "open_issues": 1023,
                 "owner": "onmyway133",
                 "repo": "blog",
-                "stars": 701,
+                "stars": 700,
                 "topics": [
                   "blog",
                   "markdown"
@@ -2989,7 +2989,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:16:36.591Z",
+    "last_updated": "2026-11-29T03:18:16.973Z",
     "original_repository_info": {
       "archived": false,
       "description": ":japanese_castle: Better ways to structure iOS apps",

@@ -103,7 +103,7 @@ Model View ViewModel
 
 ### Repos
 
-* [swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) ⭐ 15,046 | 🐛 30 | 🌐 Swift | 📅 2026-11-05 A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.
+* [swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) ⭐ 15,044 | 🐛 30 | 🌐 Swift | 📅 2026-11-05 A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.
 
 # Clean Architecture
 
@@ -148,15 +148,15 @@ Model View ViewModel
 * [RxFeedback](https://github.com/kzaher/RxFeedback) ⭐ 1,016 | 🐛 18 | 🌐 Swift | 📅 2023-09-21 Architecture for RxSwift
 * [tempura-swift](https://github.com/BendingSpoons/tempura-swift) ⚠️ Archived A holistic approach to iOS development, inspired by Redux and MVVM
 * [SwiftRex](https://github.com/SwiftRex/SwiftRex) ⭐ 620 | 🐛 1 | 🌐 Swift | 📅 2026-10-25 Swift + Redux + (Combine|RxSwift|ReactiveSwift) -> SwiftRex
-* [Mobius.swift](https://github.com/spotify/Mobius.swift) ⭐ 582 | 🐛 4 | 🌐 Swift | 📅 2026-08-05 A functional reactive framework for managing state evolution and side-effects from Uber
+* [Mobius.swift](https://github.com/spotify/Mobius.swift) ⭐ 583 | 🐛 4 | 🌐 Swift | 📅 2026-08-05 A functional reactive framework for managing state evolution and side-effects from Uber
 * [Dispatch](https://github.com/alexdrone/Dispatch) ⭐ 501 | 🐛 0 | 🌐 Swift | 📅 2021-10-31 Multi-store Flux implementation in Swift.
 * [tea-in-swift](https://github.com/chriseidhof/tea-in-swift) ⭐ 410 | 🐛 0 | 🌐 Swift | 📅 2017-09-19 The Elm Architecture in Swift
 * [SwiftFlux](https://github.com/yonekawa/SwiftFlux) ⭐ 234 | 🐛 6 | 🌐 Swift | 📅 2017-06-21 A type-safe Flux implementation for Swift
 * [Reactor](https://github.com/jarsen/Reactor) ⭐ 176 | 🐛 3 | 🌐 Swift | 📅 2020-06-13 Unidirectional data flow in Swift
 * [OneWay](https://github.com/DevYeom/OneWay) ⭐ 110 | 🐛 0 | 🌐 Swift | 📅 2026-06-03 A Swift library for state management with unidirectional data flow.
 * [Aftermath](https://github.com/hyperoslo/Aftermath) ⭐ 71 | 🐛 0 | 🌐 Swift | 📅 2017-03-28 Stateless message-driven micro-framework in Swift
+* [Highway](https://github.com/cooler333/Highway) ⭐ 46 | 🐛 0 | 🌐 Swift | 📅 2023-11-04 Fast and simple multi-store Redux-like architecture for iOS/OSX applications
 * [ReCombine](https://github.com/ReCombine/ReCombine) ⭐ 46 | 🐛 2 | 🌐 Swift | 📅 2021-10-25 A Swift Redux library utilizing Apple's Combine Framework
-* [Highway](https://github.com/cooler333/Highway) ⭐ 45 | 🐛 0 | 🌐 Swift | 📅 2023-11-04 Fast and simple multi-store Redux-like architecture for iOS/OSX applications
 * [ReactComponentKit](https://github.com/ReactComponentKit/ReactComponentKit) ⭐ 32 | 🐛 0 | 🌐 Swift | 📅 2019-09-19 ReactComponentKit is a library for building UIViewController based on Components.
 * [Suas-iOS](https://github.com/zendesk/Suas-iOS) Unidirectional data flow architecture implementation for iOS, macOS, tvOS and watchOS <http://suas.readme.io>
 
@@ -167,7 +167,7 @@ View Interactor Presenter Entity Router
 ### Posts
 
 * [Introduction to VIPER](https://github.com/strongself/The-Book-of-VIPER/blob/master/english/introduction-to-viper.md) ⭐ 957 | 🐛 29 | 📅 2022-11-08
-* [Viper Framework for iOS using Swift v3](https://github.com/ferranabello/Viperit) ⭐ 512 | 🐛 5 | 🌐 Swift | 📅 2021-09-15
+* [Viper Framework for iOS using Swift v3](https://github.com/ferranabello/Viperit) ⭐ 511 | 🐛 5 | 🌐 Swift | 📅 2021-09-15
 * [iOSModulesArchitecture](https://github.com/JeanLebrument/iOSModulesArchitecture) ⭐ 29 | 🐛 1 | 🌐 Swift | 📅 2016-04-07 Quick example of how divide an app into modules to respect the SOLID principles
 * [Architecting iOS Apps with VIPER](http://www.objc.io/issues/13-architecture/viper/)
 * [Brigade’s Experience Using an MVC Alternative](https://medium.com/brigade-engineering/brigades-experience-using-an-mvc-alternative-36ef1601a41f)
@@ -215,7 +215,7 @@ View Interactor Presenter
 
 ### Repos
 
-* [FlowStacks](https://github.com/johnpatrickmorgan/FlowStacks) ⭐ 972 | 🐛 24 | 🌐 Swift | 📅 2025-10-10 FlowStacks allows you to hoist SwiftUI navigation and presentation state into a Coordinator
+* [FlowStacks](https://github.com/johnpatrickmorgan/FlowStacks) ⭐ 971 | 🐛 24 | 🌐 Swift | 📅 2025-10-10 FlowStacks allows you to hoist SwiftUI navigation and presentation state into a Coordinator
 * [Stinsen](https://github.com/rundfunk47/stinsen) ⭐ 952 | 🐛 44 | 🌐 Swift | 📅 2026-03-28 Coordinators in SwiftUI. Simple, powerful and elegant.
 * [Harvest](https://github.com/inamiy/Harvest) ⚠️ Archived Harvest: Apple's Combine.framework + State Machine, inspired by Elm.
 
@@ -249,7 +249,7 @@ View Interactor Presenter
 * [AloeStackView](https://github.com/airbnb/AloeStackView) ⭐ 2,810 | 🐛 24 | 🌐 Swift | 📅 2021-08-11 A simple class for laying out a collection of views with a convenient API, while leveraging the power of Auto Layout :star:
 * [HubFramework](https://github.com/spotify/HubFramework) ⚠️ Archived Spotify’s component-driven UI framework for iOS
 * [Carbon](https://github.com/ra1028/Carbon) ⭐ 1,355 | 🐛 10 | 🌐 Swift | 📅 2024-07-13 A declarative library for building component-based user interfaces in UITableView and UICollectionView
-* [Epoxy](https://github.com/airbnb/epoxy-ios) ⭐ 1,319 | 🐛 13 | 🌐 Swift | 📅 2026-11-19 - Epoxy is a suite of declarative UI APIs for building UIKit applications in Swift
+* [Epoxy](https://github.com/airbnb/epoxy-ios) ⭐ 1,320 | 🐛 13 | 🌐 Swift | 📅 2026-11-19 - Epoxy is a suite of declarative UI APIs for building UIKit applications in Swift
 * [Static](https://github.com/venmo/Static) ⭐ 1,244 | 🐛 20 | 🌐 Swift | 📅 2021-10-22 Simple static table views for iOS in Swift.
 * [JSQDataSourcesKit](https://github.com/jessesquires/JSQDataSourcesKit) ⚠️ Archived Type-safe, value-oriented, composable data source objects that keep your view controllers light
 * [ScrollingStackViewController](https://github.com/justeat/ScrollingStackViewController) ⚠️ Archived A view controller that uses root views of child view controllers as views in a UIStackView.
@@ -258,8 +258,8 @@ View Interactor Presenter
 * [Owl](https://github.com/malcommac/Owl) ⭐ 426 | 🐛 12 | 🌐 Swift | 📅 2021-03-06 A declarative type-safe framework for building fast and flexible lists with Tables & Collections
 * [Flow](https://github.com/malcommac/Flow) ⚠️ Archived A new declarative approach to UITableView
 * [StackScrollView](https://github.com/muukii/StackScrollView) ⭐ 416 | 🐛 2 | 🌐 Swift | 📅 2022-01-26 iOS Form UI Builder in Swift (powered by UICollectionView)
-* [Bento](https://github.com/Babylonpartners/Bento) ⭐ 370 | 🐛 7 | 🌐 Swift | 📅 2020-09-01 Swift library for building component-based interfaces on top of UITableView
 * [FunctionalTableData](https://github.com/Shopify/FunctionalTableData) ⚠️ Archived Declarative UITableViewDataSource implementation
+* [Bento](https://github.com/Babylonpartners/Bento) ⭐ 370 | 🐛 7 | 🌐 Swift | 📅 2020-09-01 Swift library for building component-based interfaces on top of UITableView
 * [LiveCollections](https://github.com/scribd/LiveCollections) ⭐ 338 | 🐛 0 | 🌐 Swift | 📅 2024-05-11
 * [PagedArray](https://github.com/MrAlek/PagedArray) ⭐ 316 | 🐛 2 | 🌐 Swift | 📅 2019-10-27 A Swift data structure for easier pagination
 * [ReactiveLists](https://github.com/plangrid/ReactiveLists) ⭐ 255 | 🐛 17 | 🌐 Swift | 📅 2025-11-23 React-like API for UITableView & UICollectionView
@@ -355,7 +355,7 @@ View Interactor Presenter
 
 ### View and Model
 
-* [UITableViewCell and Model](https://github.com/onmyway133/blog/issues/154) ⭐ 701 | 🐛 1,023 | 📅 2026-11-12
+* [UITableViewCell and Model](https://github.com/onmyway133/blog/issues/154) ⭐ 700 | 🐛 1,023 | 📅 2026-11-12
 * [View Descriptors](https://152percent.com/blog/2018/4/16/view-descriptors)
 * [Preventing views from being model aware in Swift](https://www.swiftbysundell.com/posts/preventing-views-from-being-model-aware-in-swift)
 * [Building Better Views](https://www.fabisevi.ch/2019/12/26/building-better-views-part-i/)
@@ -402,7 +402,7 @@ View Interactor Presenter
 
 ### Asynchronous/Reactive Programming
 
-* [RxSwift](https://github.com/ReactiveX/RxSwift) ⭐ 24,625 | 🐛 19 | 🌐 Swift | 📅 2026-11-13 Reactive Programming in Swift
+* [RxSwift](https://github.com/ReactiveX/RxSwift) ⭐ 24,625 | 🐛 20 | 🌐 Swift | 📅 2026-11-13 Reactive Programming in Swift
 * [Operations](https://github.com/danthorpe/Operations) ⭐ 893 | 🐛 66 | 🌐 Swift | 📅 2022-12-08 A Swift framework inspired by WWDC 2015 Advanced NSOperations session.
 * [TheBinderArchitecture](https://github.com/DeclarativeHub/TheBinderArchitecture) ⭐ 151 | 🐛 7 | 📅 2019-10-14 A declarative architecture based on bindings
 * [Comparative Asynchronous Programming](https://ashfurrow.com/blog/comparative-asynchronous-programming/)
@@ -414,10 +414,10 @@ View Interactor Presenter
 ### Navigation/Coordinator/FlowController
 
 * [XCoordinator](https://github.com/quickbirdstudios/XCoordinator) ⭐ 2,392 | 🐛 18 | 🌐 Swift | 📅 2026-07-02 Powerful navigation library for iOS based on the coordinator pattern
-* [RxFlow](https://github.com/RxSwiftCommunity/RxFlow) ⭐ 1,904 | 🐛 2 | 🌐 Swift | 📅 2025-05-21 RxFlow is a navigation framework for iOS applications based on a Reactive Flow Coordinator pattern
+* [RxFlow](https://github.com/RxSwiftCommunity/RxFlow) ⭐ 1,905 | 🐛 2 | 🌐 Swift | 📅 2025-05-21 RxFlow is a navigation framework for iOS applications based on a Reactive Flow Coordinator pattern
 * [Compass](https://github.com/hyperoslo/Compass) ⭐ 814 | 🐛 6 | 🌐 Swift | 📅 2020-11-19 Compass helps you setup a central navigation system for your application
-* [URL Routing with Compass](https://github.com/onmyway133/blog/issues/110) ⭐ 701 | 🐛 1,023 | 📅 2026-11-12 :star:
-* [Coordinator and FlowController](https://github.com/onmyway133/blog/issues/106) ⭐ 701 | 🐛 1,023 | 📅 2026-11-12
+* [URL Routing with Compass](https://github.com/onmyway133/blog/issues/110) ⭐ 700 | 🐛 1,023 | 📅 2026-11-12 :star:
+* [Coordinator and FlowController](https://github.com/onmyway133/blog/issues/106) ⭐ 700 | 🐛 1,023 | 📅 2026-11-12
 * [Weavy](https://github.com/twittemb/Weavy) ⚠️ Archived Navigation framework for iOS applications based on a weaving pattern
 * [Coordinators Redux](http://khanlou.com/2015/10/coordinators-redux/)
 * [Deep links with no brainer](http://ilya.puchka.me/deeplinks-no-brainer/)
@@ -519,4 +519,4 @@ This project is released under the MIT license. See [LICENSE.md.](https://github
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
