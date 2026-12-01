@@ -593,7 +593,7 @@
                 "open_issues": 50,
                 "owner": "ReSwift",
                 "repo": "ReSwift",
-                "stars": 7580,
+                "stars": 7579,
                 "topics": [
                   "redux",
                   "reswift",
@@ -1493,7 +1493,7 @@
                 "open_issues": 130,
                 "owner": "Jasonette",
                 "repo": "JASONETTE-iOS",
-                "stars": 5220,
+                "stars": 5219,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:06.873Z"
@@ -2222,7 +2222,7 @@
                 "open_issues": 119,
                 "owner": "uber",
                 "repo": "RIBs",
-                "stars": 7953,
+                "stars": 7954,
                 "topics": [
                   "android",
                   "architectural-patterns",
@@ -2250,11 +2250,11 @@
                 "id": 29702213,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T17:13:45Z",
-                "open_issues": 33,
+                "last_commit": "2026-12-01T09:56:02Z",
+                "open_issues": 14,
                 "owner": "artsy",
                 "repo": "eigen",
-                "stars": 3793,
+                "stars": 3794,
                 "topics": [
                   "android",
                   "app",
@@ -2866,8 +2866,8 @@
                 "id": 6656911,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-28T02:01:13Z",
-                "open_issues": 339,
+                "last_commit": "2026-12-01T05:33:37Z",
+                "open_issues": 341,
                 "owner": "stripe",
                 "repo": "stripe-ios",
                 "stars": 2580,
@@ -2890,8 +2890,8 @@
                 "id": 154433729,
                 "language": "Swift",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T03:32:57Z",
-                "open_issues": 9,
+                "last_commit": "2026-12-01T06:21:12Z",
+                "open_issues": 7,
                 "owner": "line",
                 "repo": "line-sdk-ios-swift",
                 "stars": 875,
@@ -2989,7 +2989,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:43:33.260Z",
+    "last_updated": "2026-12-01T11:13:24.860Z",
     "original_repository_info": {
       "archived": false,
       "description": ":japanese_castle: Better ways to structure iOS apps",
