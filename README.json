@@ -265,7 +265,7 @@
                 "open_issues": 18,
                 "owner": "QuickBirdEng",
                 "repo": "XCoordinator",
-                "stars": 2392,
+                "stars": 2393,
                 "topics": [
                   "coordinator",
                   "coordinator-pattern",
@@ -1216,8 +1216,8 @@
                 "id": 89347145,
                 "language": "HTML",
                 "license": "Apache-2.0",
-                "last_commit": "2026-03-27T14:02:31Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-02T12:38:02Z",
+                "open_issues": 4,
                 "owner": "infinum",
                 "repo": "ios-viper-xcode-templates",
                 "stars": 588,
@@ -2250,8 +2250,8 @@
                 "id": 29702213,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T09:56:02Z",
-                "open_issues": 14,
+                "last_commit": "2026-12-02T16:07:35Z",
+                "open_issues": 17,
                 "owner": "artsy",
                 "repo": "eigen",
                 "stars": 3794,
@@ -2610,7 +2610,7 @@
                 "open_issues": 20,
                 "owner": "ReactiveX",
                 "repo": "RxSwift",
-                "stars": 24625,
+                "stars": 24626,
                 "topics": [
                   "functional",
                   "ios",
@@ -2698,7 +2698,7 @@
                 "open_issues": 18,
                 "owner": "QuickBirdEng",
                 "repo": "XCoordinator",
-                "stars": 2392,
+                "stars": 2393,
                 "topics": [
                   "coordinator",
                   "coordinator-pattern",
@@ -2866,8 +2866,8 @@
                 "id": 6656911,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-12-01T05:33:37Z",
-                "open_issues": 341,
+                "last_commit": "2026-12-02T17:42:51Z",
+                "open_issues": 344,
                 "owner": "stripe",
                 "repo": "stripe-ios",
                 "stars": 2580,
@@ -2969,7 +2969,7 @@
                 "open_issues": 9,
                 "owner": "JohnSundell",
                 "repo": "Splash",
-                "stars": 1877,
+                "stars": 1878,
                 "topics": [
                   "command-line-tool",
                   "swift",
@@ -2989,7 +2989,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:13:24.860Z",
+    "last_updated": "2026-12-02T17:52:21.135Z",
     "original_repository_info": {
       "archived": false,
       "description": ":japanese_castle: Better ways to structure iOS apps",
